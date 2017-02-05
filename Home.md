@@ -15,3 +15,4 @@ plus : [https://plus.google.com/+%D8%B5%D8%AF%D9%8A%D9%82%D8%B9%D8%A8%D8%AF%D8%A
 youtube :  [https://www.youtube.com/channel/UCZr2VGmXdJ-yGLUZztCVFGw](youtube channel).
 ***
 
+arabic  v = ### https://github.com/sadik-fattah/arabic_market_language/wiki/Arabic
